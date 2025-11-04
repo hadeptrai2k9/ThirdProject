@@ -13,6 +13,12 @@ header {
     background-color: aqua;
 }
 
+header nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
 nav {
     background-color: aqua;
     display: inline-block;
@@ -30,10 +36,10 @@ footer {
     background-color: rgb(237, 215, 237);
 }
 
-li {
+/* li {
     display: inline-block;
     width: 500px;
-}
+} */
 
 h1 {
     text-align: center;
